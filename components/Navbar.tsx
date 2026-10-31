@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
-import { Menu, X, ShoppingCart } from "lucide-react";
+import { Menu, X } from "lucide-react";
+import { contact, getWhatsAppUrl } from "@/data/contact";
 
 const links = [
   { label: "Lava Lamps", href: "#meet-the-groove" },
@@ -39,14 +40,12 @@ export default function Navbar() {
             Shop All
           </a>
           <a
-            href="#cart"
-            aria-label="Cart"
-            className="relative text-[#EDE6D6]/60 transition-colors hover:text-orange-400"
+            href={getWhatsAppUrl()}
+            target="_blank"
+            rel="noreferrer"
+            className="rounded-full bg-green-500 px-5 py-2 text-[0.7rem] font-medium tracking-[0.12em] uppercase text-black transition-colors hover:bg-green-400"
           >
-            <ShoppingCart className="h-[18px] w-[18px]" />
-            <span className="absolute -right-2 -top-2 flex h-4 w-4 items-center justify-center rounded-full bg-orange-500 text-[9px] font-bold text-black">
-              0
-            </span>
+            WhatsApp {contact.phone}
           </a>
         </div>
 
@@ -77,6 +76,14 @@ export default function Navbar() {
             className="rounded-full bg-white/5 px-5 py-3 text-center text-xs tracking-[0.2em] uppercase"
           >
             Shop All
+          </a>
+          <a
+            href={getWhatsAppUrl()}
+            target="_blank"
+            rel="noreferrer"
+            className="rounded-full bg-green-500 px-5 py-3 text-center text-xs font-medium tracking-[0.12em] uppercase text-black"
+          >
+            WhatsApp {contact.phone}
           </a>
         </div>
       )}

@@ -12,6 +12,7 @@ import FunktasticFamily from "@/components/FunktasticFamily";
 import RealSpaces from "@/components/RealSpaces";
 import FAQ from "@/components/FAQ";
 import FinalCTA from "@/components/FinalCTA";
+import { contact, getWhatsAppUrl } from "@/data/contact";
 
 export default function Home() {
   const [hasEntered, setHasEntered] = useState(false);
@@ -49,8 +50,20 @@ export default function Home() {
             <span className="text-[0.65rem] font-normal tracking-[0.3em] uppercase text-[#EDE6D6]/40">
               Contact
             </span>
-            <a href="mailto:hello@funktasticgroove.co.ke" className="font-light transition hover:text-orange-400">
-              hello@funktasticgroove.co.ke
+            <a href={`mailto:${contact.email}`} className="font-light transition hover:text-orange-400">
+              {contact.email}
+            </a>
+            <a href={`tel:+254${contact.phone.slice(1)}`} className="font-light transition hover:text-orange-400">
+              {contact.phone}
+            </a>
+            <a href={getWhatsAppUrl()} target="_blank" rel="noreferrer" className="font-light text-green-400 transition hover:text-green-300">
+              Chat on WhatsApp
+            </a>
+            <a href={contact.instagram} target="_blank" rel="noreferrer" className="font-light transition hover:text-orange-400">
+              Instagram
+            </a>
+            <a href={contact.tiktok} target="_blank" rel="noreferrer" className="font-light transition hover:text-orange-400">
+              TikTok
             </a>
             <span className="font-light">Nairobi, Kenya</span>
           </div>
