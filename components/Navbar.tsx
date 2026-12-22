@@ -5,6 +5,7 @@ import { contact, getWhatsAppUrl } from "@/data/contact";
 
 const links = [
   { label: "Lava Lamps", href: "#meet-the-groove" },
+  { label: "Catalogue", href: "#catalogue" },
   { label: "About", href: "#about" },
   { label: "FAQ", href: "#faq" },
   { label: "Contact", href: "#contact" },

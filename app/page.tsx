@@ -4,6 +4,7 @@ import SplashScreen from "@/components/SplashScreen";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import MeetTheGroove from "@/components/MeetTheGroove";
+import Catalogue from "@/components/Catalogue";
 import ProductPage from "@/components/ProductPage";
 import NotJustALamp from "@/components/NotJustALamp";
 import About from "@/components/About";
@@ -25,6 +26,7 @@ export default function Home() {
 
       <Hero />
       <MeetTheGroove />
+      <Catalogue />
       <ProductPage />
       <NotJustALamp />
       <About />
